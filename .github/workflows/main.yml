@@ -1,0 +1,13 @@
+name: first_workflow
+
+on: 
+  push:
+    -main 
+
+jobs: 
+  exemple-job:
+  runs-on: ubunto-latest
+
+  steps:
+    -name: print a welcome message:
+     run: echo "welcome to our first github action workflow"
